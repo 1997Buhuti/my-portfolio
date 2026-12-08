@@ -198,7 +198,7 @@ export const portfolioData: PortfolioData = {
       "Full-stack engineer specializing in Node.js, TypeScript, Angular, and AWS serverless systems. Expert in AI-driven development workflows, AI SDLC, and spec-driven development, with a focus on replacing AI slop with human-crafted, production-ready software.",
     seoDescription:
       "AWS Community Builder and full-stack engineer building Next.js, TypeScript, Node.js, and AWS serverless systems. Open to remote roles and collaborations.",
-    email: "dp.manakal82@gmail.com",
+    email: "buhutimanakal@yahoo.com",
     location: "Sri Lanka · Remote",
     availability: "Open to opportunities & collaborations",
     resumeUrl:
@@ -222,7 +222,7 @@ export const portfolioData: PortfolioData = {
       },
       {
         label: "Email",
-        href: "mailto:dp.manakal82@gmail.com",
+        href: "mailto:buhutimanakal@yahoo.com",
         icon: "email",
       },
     ],
